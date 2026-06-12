@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Automation Website</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0a0a0f;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+.btn{
+    background:#6c63ff;
+    color:white;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.glow{
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:radial-gradient(circle,#8a63ff,#0a0a0f);
+    filter:blur(30px);
+    z-index:-1;
+}
+
+.hero h1{
+    font-size:60px;
+    max-width:800px;
+}
+
+.hero p{
+    margin-top:20px;
+    color:#bdbdbd;
+    max-width:600px;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.buttons button{
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    margin:0 10px;
+    cursor:pointer;
+}
+
+.primary{
+    background:#6c63ff;
+    color:white;
+}
+
+.secondary{
+    background:transparent;
+    border:1px solid white;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Framer</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <button class="btn">Get Started</button>
+</header>
+
+<section class="hero">
+    <div class="glow"></div>
+
+    <h1>Intelligent Automation for Modern Businesses.</h1>
+
+    <p>
+        Transform your workflow with smart automation solutions
+        designed for modern enterprises.
+    </p>
+
+    <div class="buttons">
+        <button class="primary">Get Started</button>
+        <button class="secondary">Learn More</button>
+    </div>
+</section>
+
+</body>
+</html>
